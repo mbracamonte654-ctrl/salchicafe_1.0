@@ -1,0 +1,180 @@
+/*estilo general*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5efe6; 
+    color: #3e2c23;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: url(https://i.etsystatic.com/41980530/r/il/dfa9ab/6090986341/il_fullxfull.6090986341_qyxg.jpg);
+    background-position: center 60%;
+    border-radius: 10%;
+}
+
+
+/*header-banner*/
+
+header {
+        background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),  
+                url(https://unbuendiaenbarcelona.com/wp-content/uploads/2020/03/salchicha1.jpg);
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 100px 20px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 15%;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+header p {
+    font-size: 18px;
+    text-align: center;
+}
+
+
+/*navegación*/
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    color: #3e2c23;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+
+/*interacción*/
+
+nav ul li a:hover {
+    color: #f4a261;
+}
+
+nav ul li a:focus {
+    outline: 2px solid #e9c46a;
+}
+
+
+/*secciones*/
+
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: #a237175a;
+    border: 1px solid #6c30044b;
+    border-radius: 5px;
+}
+
+
+/*artículos*/
+
+article {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #e0d6cc5e;
+    background-color: #faf7f2;
+}
+
+
+/*títulos*/
+
+h2 {
+    color: #f0edea; 
+    font-size: 28px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+main section p {
+    text-align: center;
+    color: black;
+}
+
+main section ul {
+    text-decoration-color: #f5efe6;
+    text-align: center;
+    list-style: none;
+}
+
+main sectiona a {
+    text-align: center;
+}
+
+#promociones {
+    text-align: center;
+}
+
+section article p {
+    text-align: center;
+}
+
+h3 {
+    color: #f4a261;
+    text-align: center; 
+}
+
+
+/*párrafos*/
+
+p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+
+/*clases personalizadas*/
+
+.destacado {
+    background-color: #ffe8a1;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.subtitulo {
+    color: #7a6a5f;
+    font-style: italic;
+}
+
+
+/*uso de id*/
+
+#promociones {
+    background-color: #fde2c437; 
+    border: 2px solid #f4a36124;
+}
+
+
+/*selectores combinados*/
+
+section h2 {
+    border-bottom: 2px solid #d6ccc2;
+    padding-bottom: 5px;
+}
+
+section p a {
+    color: #e76f51; 
+    text-decoration: underline;
+}
+
+
+/*footer*/
+
+footer {
+    background-color: #3e2c23;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
